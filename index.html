@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЛР5 — Интерактивная страница</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Задание 2: адаптивная вёрстка -->
+  <header class="header">
+    <h1>Мой сайт</h1>
+    <button id="burger" class="burger">☰</button>
+    <nav id="menu" class="menu">
+      <a href="#">Главная</a>
+      <a href="#">О нас</a>
+      <a href="#">Контакты</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <!-- Задание 1: баннер "Вы здесь?" -->
+    <div id="idleBanner" class="idle-banner hidden">
+      <p>Вы здесь?</p>
+      <button id="yesBtn">Да</button>
+    </div>
+
+    <section class="card">
+      <h2>Задание 1. Активность пользователя</h2>
+      <p>Подвигайте мышью или кликните — баннер исчезнет.</p>
+      <p>Кликов: <span id="clickCounter">0</span></p>
+    </section>
+
+    <!-- Задание 4: кнопка "Мне нравится" -->
+    <section class="card">
+      <h2>Задание 4. Активность</h2>
+      <button id="likeBtn">Мне нравится</button>
+      <p id="likeMessage" class="like-message hidden">Вы активный пользователь!</p>
+    </section>
+
+    <!-- Задание 5: таблица событий -->
+    <section class="card">
+      <h2>Задание 5. Мини-анализ взаимодействий</h2>
+      <table id="eventTable">
+        <thead>
+          <tr><th>Время</th><th>Событие</th><th>Доп. информация</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 ЛР5</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
